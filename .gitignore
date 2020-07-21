@@ -18,3 +18,5 @@ wagalytics_key.json
 
 .coverage
 .s3cfg
+config.bat
+node_modules
